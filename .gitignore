@@ -1,0 +1,14 @@
+# Database exports and local data
+*.csv
+*.xlsx
+*.xls
+
+# Database backups
+*.sql.gz
+*.bak
+
+# macOS system files
+.DS_Store
+
+# Editor settings
+.vscode/
